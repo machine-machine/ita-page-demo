@@ -1,0 +1,23 @@
+# Casitas Ita Ita
+
+> Family-run beach casitas in a wildlife garden, 200 m from Punta Uva beach, Limón, Costa Rica.
+> Example rebuild page for the property; photos are the property's own listing photos.
+
+## Facts (all traceable)
+
+- Address: Villas Itaita, diagonal supermercado El Trueke, calle principal, Punta Uva, Limón 70403, Costa Rica
+- Coordinates: 9.63689, -82.7012095 (from the property's Booking.com map pin)
+- Phone: +506 6455 2363
+- Booking: direct widget + WhatsApp, no platform commission
+- Rating: 8.6/10 from 49 Booking.com reviews; location 9.4/10
+- Check-in 15:00–22:00, check-out 11:00; guests 18+; pets allowed, charge applies; parties/events not allowed
+- Payment: cash only (Booking.com "Important & legal info")
+- Amenities: free Wi-Fi, free private parking, family rooms, garden, shared lounge, breakfast, on-site coffee shop, open-air guest kitchen
+- 200 m to Punta Uva beach; between Puerto Viejo and Manzanillo, next to the Gandoca-Manzanillo refuge
+- Distance from San José: 224 km, roughly 4–5 hours on the coastal road (OSRM driving route)
+- Price: from about USD 68 per night, mid/green season (aggregator rate, Priceline listing)
+- Hosts: Molly and Sebastian, named by guests in Booking.com reviews
+- Guest quote (Booking.com, "Jamie", United Kingdom): "Cute casita in nature, very close to the beach. Molly and Sebastian were excellent hosts and very welcoming."
+
+## Pages
+- [Home](https://itaita.m-2.cc/): casitas, coffee, FAQ, location

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://itaita.m-2.cc/sitemap.xml
